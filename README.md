@@ -291,3 +291,10 @@ npm test
 **Gitfut:** https://gitfut.com/najwer23  
 **Nook:** https://najwer23.github.io/nook  
 **Blog** https://najwer23.github.io/#/blog
+
+## License
+
+Copyright (C) 2026 Mariusz Najwer (najwer23)
+
+The code is licensed under GPL-3.0-or-later. See [LICENSE](LICENSE).
+This library comes with no warranty.
